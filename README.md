@@ -16,8 +16,6 @@ This paper presents a learning based planner for computing optimized 3D printing
 
 The environment can be installed using the **environment.yaml** file.
 
-![](algorithm.png)
-
 # Usage
 
 **Step 1:** Open a terminal and type **python main.py --model MODEL** (eg. **python main.py --model Bunny_wireframe**). We provide some initial models corresponding to different printing modes. Type **python main.py --help** to check all the models we provide.
